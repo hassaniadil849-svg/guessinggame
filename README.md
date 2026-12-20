@@ -1,8 +1,8 @@
 # Guessing Game — Devinez le nombre de fichiers
 
-Exécution de **make** le 20/12/2026 à 22:16:56 UTC.
+Exécution de **make** le 20/12/2026 à 22:21:05 UTC.
 
-Le script `guessinggame.sh` contient **35 lignes**.
+Le script `guessinggame.sh` contient **34 lignes**.
 
 ## Comment jouer
 

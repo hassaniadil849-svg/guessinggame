@@ -22,7 +22,6 @@ while true; do
         continue
     fi
 
-    # Ignorer les zéros initiaux et éviter les débordements sur les grands nombres.
     essai=${BASH_REMATCH[1]}
     if [[ $essai == "$nombre" ]]; then
         echo "Félicitations ! Vous avez trouvé le bon nombre de fichiers."
